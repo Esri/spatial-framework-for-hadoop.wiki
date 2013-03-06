@@ -19,6 +19,6 @@ The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about
 * This geoprocessing tool expects that the workflow XML has already been copied to HDFS and that the job properties file supplied to the tool points to that workflow.
 
 ### Features To JSON
-*Features to JSON* converts a feature class to a JSON file format.  The JSON file format can be either [[Enclosed JSON]] or [[Unenclosed JSON]].
+*Features to JSON* converts a feature class to a JSON file format.  The JSON file format can be either Enclosed JSON or Unenclosed JSON.  See [[JSON Formats]].
 ### JSON To Features
 *JSON to Features* converts a JSON file to a feature layer
