@@ -8,5 +8,5 @@
 
 ## What else should I know about?
 
-* [Esri Geometry API](https://github.com/Esri/geometry-api-java)
-* [[Hive Spatial API]]
+* [Esri Geometry API](https://github.com/Esri/geometry-api-java) - Enables spatial data processing in 3rd-party data-processing solutions
+* [[Hive Spatial Library]] - Supplies Hive User Defined Functions built on top of the geometry API for spatial data processing in Hive
