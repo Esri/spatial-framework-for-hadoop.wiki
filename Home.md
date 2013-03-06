@@ -2,8 +2,8 @@
 
 ## What are the Hadoop Tools?
 
-* [[Geoprocessing Tools]]
-* [[Hadoop Utilities]]
+* [[Geoprocessing Tools]] - ArcGIS Geoprocessing tools for Hadoop
+* [[Hadoop Utilities]] - Java helper utilities for Hadoop
 * [[Sample Workflows]]
 
 ## What else should I know about?
