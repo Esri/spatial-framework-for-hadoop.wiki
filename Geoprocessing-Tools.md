@@ -16,7 +16,7 @@ The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about
 *Execute Workflow* executes an Oozie workflow application on a Hadoop system with the Oozie component installed.
 
 > **Usage Notes**
-* This GP tool expects that the workflow XML has already been uploaded to HDFS and that the job properties file supplied to the tool points to that workflow.
+* This geoprocessing tool expects that the workflow XML has already been copied to HDFS and that the job properties file supplied to the tool points to that workflow.
 
 ### Features To JSON
 *Features to JSON* converts a feature class to a JSON file format.  The JSON file format can be either [[Enclosed JSON]] or [[Unenclosed JSON]].
