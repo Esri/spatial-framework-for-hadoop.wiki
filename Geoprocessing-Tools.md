@@ -1,7 +1,9 @@
 # Geoprocessing Tools
 
-### Copy From [HDFS](http://en.wikipedia.org/wiki/Hadoop_Distributed_File_System#Hadoop_Distributed_File_System)
-*Copy From HDFS* copies a file or directory from a remote HDFS to a local file system.
+The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about) tools listed below are provided to simplify interaction between ArcGIS and Hadoop components.
+
+### Copy From HDFS 
+*Copy From HDFS* copies a file or directory from a remote [HDFS](http://en.wikipedia.org/wiki/Hadoop_Distributed_File_System#Hadoop_Distributed_File_System) to a local file system.
 
 > **Usage Notes**
 * If the remote path is a **directory** and the local path is a **directory**, each file from the remote directory will be copied to the local directory.
