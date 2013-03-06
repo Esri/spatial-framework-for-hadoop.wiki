@@ -5,7 +5,7 @@ The Hadoop Utilities provide helper methods for developers using Esri [[JSON fil
 * Enclosed JSON
  * EnclosedJsonInputFormat
  * EnclosedJsonRecordReader
-* UnenclosedJsonInputFormat
+* Unenclosed JSON
  * UnecnlosedJsonInputFormat
  * UnenclosedJsonRecordReader 
 
