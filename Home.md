@@ -4,7 +4,7 @@
 
 * [[Geoprocessing Tools]] - ArcGIS Geoprocessing tools for Hadoop
 * [[Hadoop Utilities]] - Java helper utilities for Hadoop
-* [[Sample Workflows]]
+* [[Sample Workflows]] - Sample workflows developing Hive and MapReduce applications
 
 ## What else should I know about?
 
