@@ -105,7 +105,7 @@ public void map(LongWritable key, Text val, Context context)
     // loop through each feature in the feature class
     for (EsriFeature feature : featureClass.features)
     {
-        // check to see if if the feature geometry contains the point that we
+        // check to see if the feature geometry contains the point that we
         // are interested in
     	if (GeometryEngine.contains(feature.geometry, point, spatialReference))
     	{
