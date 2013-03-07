@@ -9,7 +9,7 @@ This library contains:
 
 ## InputFormats and RecordReaders
 
-InputFormats and RecordReaders separate data into [splits and records](http://wiki.apache.org/hadoop/HadoopMapReduce) that can be distributed across multiple mappers and map tasks.  Each split is given to a mapper which then loops through each record in the split and calls `map<K,V>()`  on it.  `K` is the key associated with a record and `V` is the value.  For us this key is the character offset from the start of the file to the start of the record in the file, and the value is the JSON text of the record. 
+InputFormats and RecordReaders separate data into [splits and records](http://wiki.apache.org/hadoop/HadoopMapReduce) that can be distributed across multiple mappers and map tasks.  Each split is given to a mapper which then loops through each record in the split and calls `map<K,V>()`  on it.  `K` is the key associated with a record and `V` is the value.  For our formats, this key is the character offset from the start of the file to the start of the record in the file, and the value is the JSON text of the record.  Don't focus too much on the `K` as we are really only interested in the `V`. 
 
 
 Take this small dataset of two [[Unenclosed JSON|JSON Formats]]  files that live in the Hadoop file system (HDFS).  Each file has a couple of records that contain the U.S. state and a geometry representing the state's boundary.
