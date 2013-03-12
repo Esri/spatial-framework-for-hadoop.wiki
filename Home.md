@@ -1,8 +1,8 @@
 # Hadoop Tools wiki page
 
-## What are the Hadoop Developer Tools?
+## What are the Hadoop Tools?
 
-* [[Hadoop Utilities]] - Java helper utilities for Hadoop
+* [[Hadoop Developer Utilities]] - Java helper utilities for Hadoop
 * [[Sample Workflows]] - Sample workflows developing Hive and MapReduce applications
 
 ## What else should I know about?
