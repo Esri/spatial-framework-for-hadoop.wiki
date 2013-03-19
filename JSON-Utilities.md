@@ -1,4 +1,4 @@
-The Hadoop Utilities provide helper methods for developers using Esri [[JSON file formats|JSON Formats]] in MapReduce applications.  
+The JSON Utilities provide helper methods for developers using Esri [[JSON file formats|JSON Formats]] in MapReduce applications.  
 
 This library contains:
 
