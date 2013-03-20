@@ -1,5 +1,3 @@
-**Quick Links**
-
 **JSON Utilities**
 * [[Overview|JSON Utilities]]
 * [Javadoc](http://esri.github.com/spatial-framework-hadoop/json/)
