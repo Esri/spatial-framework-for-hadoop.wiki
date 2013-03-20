@@ -1,12 +1,14 @@
-# Hadoop Tools wiki page
+# Spatial Framework for Hadoop
 
-## What is in the Hadoop toolkit?
+The Spatial Framework for Hadoop provides utilties for spatial data processing in Hadoop.
 
-* [[Hadoop Utilities]] - Java helper utilities for Hadoop developers
+## What is in the framework?
+
+* [JSON Utilities](https://github.com/Esri/spatial-framework-hadoop/wiki/JSON-Utilities) - Utilities for interacting with JSON exported from ArcGIS
+* [Hive Spatial](https://github.com/Esri/spatial-framework-hadoop/wiki/Hive-Spatial) - User-Defined Functions and SerDes for spatial analysis in Hive
 
 ## What else should I know about?
 
 * [Esri Geometry API](https://github.com/Esri/geometry-api-java) - Enables spatial data processing in 3rd-party data-processing solutions
-* [Spatial Tools for Hive](https://github.com/Esri/spatial-tools-hive) - Supplies Hive User Defined Functions built on top of the geometry API for spatial data processing in Hive
 * [Geoprocessing Tools](https://github.com/Esri/gp-tools-hadoop) - ArcGIS Geoprocessing tools for Hadoop
 * [[JSON Data Formats|JSON Formats]] - Overview of the two supported JSON formats
