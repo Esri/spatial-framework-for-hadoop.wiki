@@ -1,4 +1,4 @@
-Hive uses [SerDes](https://cwiki.apache.org/confluence/display/Hive/SerDe) (Serializer/Deserializer) to map structured/unstructured data into tables that can be queried in a similar way to a traditional relational database. JSON is not tabular, but it is structured and the [JSON Formats](https://github.com/Esri/spatial-framework-hadoop/wiki/JSON-Formats) exported from ArcGIS can easily be mapped to rows and columns using the JsonSerde provided with these tools.
+Hive uses [SerDes](https://cwiki.apache.org/confluence/display/Hive/SerDe) (Serializers/Deserializers) to map both structured and unstructured data into tables that can then be queried in a similar manner to a traditional relational database. JSON is not tabular, but it is structured and the [JSON Formats](https://github.com/Esri/spatial-framework-hadoop/wiki/JSON-Formats) exported from ArcGIS can easily be mapped to rows and columns using the JsonSerde provided with these tools.
 
 ***
 
