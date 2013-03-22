@@ -1,9 +1,9 @@
-The JSON Utilities provide helper methods for developers using Esri [[JSON file formats|JSON Formats]] in MapReduce applications.  
+The **JSON Utilities** provide helper methods for developers using Esri [[JSON file formats|JSON Formats]] in MapReduce applications.  
 
 This library contains:
 
 * **InputFormats** - These are classes that Hadoop uses to decide how input data is split between mappers.
-* **RecordReaders** - These are classes that define how a data-split is broken into records (Key/Value pairs).  RecordReaders are used in conjunction with the InputFormats. 
+* **RecordReaders** - These are classes that define how a data-split is broken into records (key/value pairs).  RecordReaders are used in conjunction with the InputFormats. 
 * **EsriFeatureClass** - This class provides a data structure that represents a set of geometries and associated attributes that can be directly constructed from the [[Enclosed JSON|JSON Formats]] file format. 
 
 
@@ -12,7 +12,7 @@ This library contains:
 InputFormats and RecordReaders separate data into [splits and records](http://wiki.apache.org/hadoop/HadoopMapReduce) that can be distributed across multiple mappers and map tasks.  Each split is given to a mapper which then loops through each record in the split and calls `map<K,V>()`  on it.  `K` is the key associated with a record and `V` is the value.  For our formats, this key is the character offset from the start of the file to the start of the record in the file, and the value is the JSON text of the record.  Don't focus too much on the `K` as we are really only interested in the `V`. 
 
 
-Take this small dataset of two [[Unenclosed JSON|JSON Formats]]  files that live in the Hadoop file system (HDFS).  Each file has a couple of records that contain the U.S. state and a geometry representing the state's boundary.
+Take this small dataset of two [[Unenclosed JSON|JSON Formats]]  files that live in the Hadoop file system (HDFS).  Each file has a couple of records that contain a U.S. state name and a geometry representing the state's boundary.
 
 > * /path/to/data/
   - data-1.json <br/>
@@ -26,7 +26,7 @@ Take this small dataset of two [[Unenclosed JSON|JSON Formats]]  files that live
     { "attributes" : { "Name" : "Colorado" }, "geometry" : ... }
     ```
 
-For this dataset, we will use `UnenclosedJsonInputFormat` and `UnenclosedJsonRecordReader`.  The record reader is created for each input split by the input format under the covers.
+For this dataset, we will use `UnenclosedJsonInputFormat` and `UnenclosedJsonRecordReader`.  The RecordReader is created for each input split by the input format under the covers.
 
 In this case, each mapper will receive an entire `.json` file.  
 
