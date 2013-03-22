@@ -1,6 +1,6 @@
-The Hive user defined functions are modeled on the OGC standard implementation of [ST_Geometry](http://resources.arcgis.com/en/help/main/10.1/index.html#/A_quick_tour_of_SQL_functions_used_with_ST_Geometry/006z0000003n000000/).  However, there are some deviations from the standard which are detailed below.
+The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-Documentation) are modeled after existing implementations of [ST_Geometry](http://resources.arcgis.com/en/help/main/10.1/index.html#/A_quick_tour_of_SQL_functions_used_with_ST_Geometry/006z0000003n000000/).  Listed below are some differences from the SQL-based implementations.
 
-### Additional Functions in Hive-Spatial
+### Additional ST_Geometry Functions in Hive
 
 * **ST_GeomFromJson** - Create a geometry from Esri JSON
 * **ST_AsJson** - Return Esri JSON representation of geometry
@@ -10,20 +10,18 @@ The Hive user defined functions are modeled on the OGC standard implementation o
 * **ST_SetSRID** - set the spatial-reference ID, for a geometry constructed without it
 * **ST_GeodesicLengthWGS84** - geodesic length in meters rather than in angles
 
-### Functional Differences
+### ST_Geometry Functions with Different Behavior
 
 * **Overloaded constructors** -
   These overloaded constructors differ from other ST_Geometry implementations in how the caller can specify the spatial-reference ID.  Default SRID is plane, when the SRID is not specified.
-    - _Hive_: does not accept SRID in second argument - wrap with ST_SetSRID or use ST_GeomFromText;
-    - _PostgreSQL_: SRID in second argument is optional;
-    - _Oracle_: SRID in second argument is required.  
-  Applies To:
-    - ST_Point
-    - ST_LineString
-    - ST_Polygon
-    - ST_MultiPoint
-    - ST_MultiLineString
-    - ST_MultiPolygon
+
+  - _Hive_: does not accept SRID in second argument - wrap with ST_SetSRID or use ST_GeomFromText;
+  - _PostgreSQL_: SRID in second argument is optional;
+  - _Oracle_: SRID in second argument is required.  
+
+    Applies To:
+        - ST_Point - ST_LineString - ST_Polygon - ST_MultiPoint - ST_MultiLineString - ST_MultiPolygon
+
 * **ST_PointN** - Return type varies in the case of index out of range -
 _Hive_: null;
 _PostgreSQL_: empty;
@@ -36,7 +34,8 @@ ST_Intersection(ST_Polygon(2,0, 3,1, 2,1), ST_Polygon(1,1, 4,1, 4,4, 1,4))) -- M
 ST_Union(ST_LineString(2,3, 4,5), ST_Point(1,1)) -- MULTILINESTRING ((2 3, 4 5))
 * **ST_SymmetricDiff** - Hive-spatial follows the naming in the Esri implemention of ST_Geometry.  For the OGC naming, use an alias:  create temporary function ST_SymDifference as 'com.esri.hadoop.hive.ST_SymmetricDiff';
 
-### Unsupported Functions
+### ST_Geometry Functions Not Supported in Hive
+#### (but may be in some SQL implementations)
 
 * **ST_GeomCollection**, **ST_GeomFromText**, **ST_NumGeometries**, **ST_GeometryN** - collection of varying geometry types is not supported; hive supports arrays
 * **ST_Geometry** - no constructor of this name - use one of the other constructors, e.g. ST_GeomFromText
