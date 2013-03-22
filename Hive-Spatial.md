@@ -1,4 +1,4 @@
-The Hive Spatial component of this spatial framework adds geometric [[user-defined functions|UDF Documentation]] (UDFs) to Hive.  These UDFs are built on top of the [Esri Geometry API](https://github.com/Esri/geometry-api-java) and are modeled on ST_Geometry.  
+The **Hive Spatial** component of this spatial framework adds geometric [[user-defined functions|UDF Documentation]] (UDFs) to Hive.  These UDFs are built on top of the [Esri Geometry API](https://github.com/Esri/geometry-api-java) and are modeled on the [ST_Geometry](http://resources.arcgis.com/en/help/main/10.1/index.html#/What_is_the_ST_Geometry_storage_type/006z000000ws000000/) OGC compliant geometry type.  
 
 ```sql
 SELECT counties.name, count(*) cnt FROM counties
