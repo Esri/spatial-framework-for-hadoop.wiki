@@ -47,11 +47,11 @@ OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat'
 There are a few things to note in the create statement: 
 
 1. Column names are not case sensitive.  So while the attribute in the JSON is `NAME`, you can reference it as `Name`. 
-2. The geometry is mapped to whichever column is defined with the type `binary`.  There can only be one column defined as `binary` to remove the chance of ambiguity. 
+2. The geometry is mapped to whichever column is defined with the type `binary`.  As a consequence, we only allow one column to be defined as `binary` in order to remove any potential ambiguity. 
 3. Attributes that are not defined in the column list will simply be discarded.
 4. The Hadoop input format `com.esri.json.hadoop.UnenclosedJsonInputFormat` from the [Spatial Framework for Hadoop](https://github.com/Esri/spatial-framework-hadoop) is necessary for the SerDe to work.  See [InputFormats and RecordReaders](https://github.com/Esri/spatial-framework-hadoop/wiki/Hadoop-Utilities). 
 
-So now that we have the table created, we can interact the JSON as if it were a table.
+Once the table is created, you can interact with the JSON as if it were a table.
 
 ```bash
 hive> DESCRIBE counties;
