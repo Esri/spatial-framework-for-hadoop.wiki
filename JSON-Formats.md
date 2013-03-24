@@ -70,7 +70,7 @@ The unenclosed JSON is a simplified version of the enclosed JSON.  There is no h
           "Id": 43,
           "Name": "Feature 1"
         }
-},
+}
 {
   "geometry": {
           "x": -100.65,
