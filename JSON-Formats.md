@@ -13,38 +13,45 @@ An enclosed JSON document is a valid document in its entirety based on standard 
 
 ```json
 {
-  "displayFieldName" : "",
-  "fieldAliases" : { ... },
-  "geometryType" : "esriGeometryPolygon",
-  "spatialReference" : { "wkid" : 4326 },
-  "fields" : [ ... ],
-  "features" : [
-    {
-      "attributes" : {
-        "OBJECTID" : 1,
-        "NAME" : "Redlands"
-	...
+    "geometryType": "esriGeometryPoint",
+    "spatialReference": {
+      "wkid": 4326
+    },
+    "fields": [
+      {
+        "name": "Id",
+        "type": "esriFieldTypeOID",
+        "alias": "Id"
       },
-      "geometry" : {
-        "rings" : [
-	...
-        ]
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
       }
-    }
-,
-    {
-      "attributes" : {
-        "OBJECTID" : 2,
-        "NAME" : "Riverside"
-	...
+    ],
+    "features": [
+      {
+        "geometry": {
+          "x": -104.44,
+          "y": 34.83
+        },
+        "attributes": {
+          "Id": 43,
+          "Name": "Feature 1"
+        }
       },
-      "geometry" : {
-        "rings" : [
-        ...
-	]
+      {
+        "geometry": {
+          "x": -100.65,
+          "y": 33.69
+        },
+        "attributes": {
+          "Id": 67,
+          "Name": "Feature 2"
+        }
       }
-    }
-  ]
+    ]
+  }
 }
 
 ```
@@ -55,29 +62,23 @@ The unenclosed JSON is a simplified version of the enclosed JSON.  There is no h
 
 ```json
 {
-  "attributes" : {
-    "OBJECTID" : 1,
-    "NAME" : "Redlands"
-     ...
-  },
-  "geometry" : {
-    "rings" : [
-     ...
-    ]
-  }
-}
-
-{
-  "attributes" : {
-    "OBJECTID" : 2,
-    "NAME" : "Riverside"
-     ...
-  },
-  "geometry" : {
-    "rings" : [
-     ...
-    ]
-  }
-}
-
+        "geometry": {
+          "x": -104.44,
+          "y": 34.83
+        },
+        "attributes": {
+          "Id": 43,
+          "Name": "Feature 1"
+        }
+      },
+      {
+        "geometry": {
+          "x": -100.65,
+          "y": 33.69
+        },
+        "attributes": {
+          "Id": 67,
+          "Name": "Feature 2"
+        }
+      }
 ```
