@@ -51,8 +51,8 @@ An enclosed JSON document is a valid document in its entirety based on standard 
         }
       }
     ]
-  }
-}
+ }
+
 
 ```
 
