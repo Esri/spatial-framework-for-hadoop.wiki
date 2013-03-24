@@ -62,23 +62,23 @@ The unenclosed JSON is a simplified version of the enclosed JSON.  There is no h
 
 ```json
 {
-        "geometry": {
+  "geometry": {
           "x": -104.44,
           "y": 34.83
         },
-        "attributes": {
+  "attributes": {
           "Id": 43,
           "Name": "Feature 1"
         }
-      },
-      {
-        "geometry": {
+},
+{
+  "geometry": {
           "x": -100.65,
           "y": 33.69
         },
-        "attributes": {
+  "attributes": {
           "Id": 67,
           "Name": "Feature 2"
         }
-      }
+}
 ```
