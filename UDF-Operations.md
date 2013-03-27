@@ -1,4 +1,3 @@
-
 ***
 # Operations
 ***
@@ -21,8 +20,13 @@ SELECT ST_Boundary(ST_Polygon(1,1, 4,1, 1,4)) FROM src LIMIT 1;  -- LINESTRING(1
 ## ST_ConvexHull
   **Overloads:**
 * **`ST_ConvexHull(ST_Geometry, ST_Geometry, ...)`** *returns an ST_Geometry as the convex hull of the supplied ST_Geometries*
-Example: SELECT ST_AsText(ST_ConvexHull(ST_Point(0, 0), ST_Point(0, 1), ST_Point(1, 1))) FROM onerow;
+
+
+**Examples:**
+```sql
+SELECT ST_AsText(ST_ConvexHull(ST_Point(0, 0), ST_Point(0, 1), ST_Point(1, 1))) FROM onerow;
 MULTIPOLYGON (((0 0, 1 1, 0 1, 0 0)))
+```
 
 ## ST_Difference
   **Overloads:**
@@ -103,5 +107,9 @@ MULTIPOLYGON (((0 0, 2 0, 2 1, 1 1, 1 2, 0 2, 0 0)), ((3 1, 3 3, 1 3, 1 2, 2 2, 
 ## ST_Union
   **Overloads:**
 * **`ST_Union(ST_Geometry, ST_Geometry, ...)`** *returns an ST_Geometry as the union of the supplied ST_Geometries*
-Example: SELECT ST_AsText(ST_Union(ST_Polygon(1, 1, 1, 4, 4, 4, 4, 1), ST_Polygon(4, 1, 4, 4, 4, 8, 8, 1))) FROM onerow;
+
+**Examples:**
+```sql
+SELECT ST_AsText(ST_Union(ST_Polygon(1, 1, 1, 4, 4, 4, 4, 1), ST_Polygon(4, 1, 4, 4, 4, 8, 8, 1))) FROM onerow;
 MULTIPOLYGON (((4 1, 8 1, 4 8, 4 4, 1 4, 1 1, 4 1)))
+```
