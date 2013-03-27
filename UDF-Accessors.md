@@ -1,3 +1,4 @@
+
 ***
 # Accessors
 ***
@@ -5,7 +6,7 @@
 
 ## ST_Area
   **Overloads:**
-* **`ST_Area(polygon)`** *returns the area of polygon or multipolygon*
+* **`ST_Area(ST_Polygon)`** *returns the area of polygon or multipolygon*
   
 **Example:**
 ```sql
@@ -44,6 +45,15 @@ SELECT ST_Area(ST_Polygon(1,1, 1,4, 4,4, 4,1)) FROM src LIMIT 1;  --  9.0
 > SELECT ST_Dimension(ST_Polygon(2,0, 2,3, 3,0)) FROM src LIMIT 1;  -- 2
 ```
 
+## ST_Distance
+  **Overloads:**
+* **`ST_Distance(ST_Geometry1, ST_Geometry2)`** *returns the distance between 2 ST_Geometry objects*
+  
+**Example:**
+```sql
+SELECT ST_Distance(ST_Point(0.0,0.0), ST_Point(3.0,4.0)) FROM src LIMIT 1;  --  5.0
+```
+
 ## ST_GeodesicLengthWGS84
   **Overloads:**
 * **`ST_GeodesicLengthWGS84(line)`** *returns distance along line on WGS84 spheroid, in meters, for geographic coordinates*
@@ -56,12 +66,12 @@ SELECT ST_GeodesicLengthWGS84(ST_Linestring(0.0,80.0, 0.3,80.4)) FROM src LIMIT 
 
 ## ST_GeometryN
   **Overloads:**
-* **`ST_GeometryN(geometryCollection)`** *return the Nth ST_Geometry in the collection*
+* **`ST_GeometryN(ST_GeometryCollection, n)`** *return the nth ST_Geometry in the collection (1-based index)*
   
 **Example:**
 ```sql
-> SELECT ST_GeometryN(ST_GeomFromText('multipoint ((10 40), (40 30), (20 20), (30 10))'), 3) FROM src LIMIT 1;  -- ST_Point(20 20)
-> SELECT ST_GeometryN(ST_GeomFromText('multilinestring ((2 4, 10 10), (20 20, 7 8))'), 2) FROM src LIMIT 1;  -- ST_Linestring(20 20, 7 8)
+SELECT ST_GeometryN(ST_GeomFromText('multipoint ((10 40), (40 30), (20 20), (30 10))'), 3) FROM src LIMIT 1;  -- ST_Point(20 20)
+SELECT ST_GeometryN(ST_GeomFromText('multilinestring ((2 4, 10 10), (20 20, 7 8))'), 2) FROM src LIMIT 1;  -- ST_Linestring(20 20, 7 8)
 ```
 
 ## ST_Is3D
@@ -78,12 +88,12 @@ SELECT ST_GeodesicLengthWGS84(ST_Linestring(0.0,80.0, 0.3,80.4)) FROM src LIMIT 
 
 ## ST_IsClosed
   **Overloads:**
-* **`ST_IsClosed([multi`** *] line) - return true if the linestring or multi-line is closed*
+* **`ST_IsClosed(ST_[Multi]LineString)`** *return true if the linestring or multi-line is closed*
   
 **Example:**
 ```sql
-> SELECT ST_IsClosed(ST_LineString(0.,0., 3.,4., 0.,4., 0.,0.)) FROM src LIMIT 1;  -- true
-> SELECT ST_IsClosed(ST_LineString(0.,0., 3.,4.)) FROM src LIMIT 1;  -- false
+SELECT ST_IsClosed(ST_LineString(0.,0., 3.,4., 0.,4., 0.,0.)) FROM src LIMIT 1;  -- true
+SELECT ST_IsClosed(ST_LineString(0.,0., 3.,4.)) FROM src LIMIT 1;  -- false
 ```
 
 ## ST_IsEmpty
@@ -142,8 +152,8 @@ SELECT ST_Length(ST_Line(0.0,0.0, 3.0,4.0)) FROM src LIMIT 1;  --  5.0
   
 **Example:**
 ```sql
-> SELECT ST_MaxM(ST_PointM(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
-> SELECT ST_MaxM(ST_LineString('linestring m (1.5 2.5 2, 3.0 2.2 1)) FROM src LIMIT 1;  -- 1
+SELECT ST_MaxM(ST_PointM(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
+SELECT ST_MaxM(ST_LineString('linestring m (1.5 2.5 2, 3.0 2.2 1)')) FROM src LIMIT 1;  -- 1
 ```
 
 ## ST_MaxX
@@ -172,8 +182,8 @@ SELECT ST_Length(ST_Line(0.0,0.0, 3.0,4.0)) FROM src LIMIT 1;  --  5.0
   
 **Example:**
 ```sql
-> SELECT ST_MaxZ(ST_PointZ(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
-> SELECT ST_MaxZ(ST_LineString('linestring z (1.5 2.5 2, 3.0 2.2 1)) FROM src LIMIT 1;  -- 1
+SELECT ST_MaxZ(ST_PointZ(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
+SELECT ST_MaxZ(ST_LineString('linestring z (1.5 2.5 2, 3.0 2.2 1)')) FROM src LIMIT 1;  -- 1
 ```
 
 ## ST_MinM
@@ -182,8 +192,8 @@ SELECT ST_Length(ST_Line(0.0,0.0, 3.0,4.0)) FROM src LIMIT 1;  --  5.0
   
 **Example:**
 ```sql
-> SELECT ST_MinM(ST_PointM(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
-> SELECT ST_MinM(ST_LineString('linestring m (1.5 2.5 2, 3.0 2.2 1)) FROM src LIMIT 1;  -- 1
+SELECT ST_MinM(ST_PointM(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
+SELECT ST_MinM(ST_LineString('linestring m (1.5 2.5 2, 3.0 2.2 1)')) FROM src LIMIT 1;  -- 1
 ```
 
 ## ST_MinX
@@ -212,18 +222,28 @@ SELECT ST_Length(ST_Line(0.0,0.0, 3.0,4.0)) FROM src LIMIT 1;  --  5.0
   
 **Example:**
 ```sql
-> SELECT ST_MinZ(ST_PointZ(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
-> SELECT ST_MinZ(ST_LineString('linestring z (1.5 2.5 2, 3.0 2.2 1)) FROM src LIMIT 1;  -- 1
+SELECT ST_MinZ(ST_PointZ(1.5, 2.5, 2)) FROM src LIMIT 1;  -- 2
+SELECT ST_MinZ(ST_LineString('linestring z (1.5 2.5 2, 3.0 2.2 1)')) FROM src LIMIT 1;  -- 1
 ```
 
 ## ST_NumGeometries
   **Overloads:**
-* **`ST_NumGeometries(geometryCollection)`** *return the number of geometries in the geometry collection*
+* **`ST_NumGeometries(ST_GeometryCollection)`** *return the number of geometries in the geometry collection*
   
 **Example:**
 ```sql
-> SELECT ST_NumGeometries(ST_GeomFromText('multipoint ((10 40), (40 30), (20 20), (30 10))')) FROM src LIMIT 1;  -- 4
-> SELECT ST_NumGeometries(ST_GeomFromText('multilinestring ((2 4, 10 10), (20 20, 7 8))')) FROM src LIMIT 1;  -- 2
+SELECT ST_NumGeometries(ST_GeomFromText('multipoint ((10 40), (40 30), (20 20), (30 10))')) FROM src LIMIT 1;  -- 4
+SELECT ST_NumGeometries(ST_GeomFromText('multilinestring ((2 4, 10 10), (20 20, 7 8))')) FROM src LIMIT 1;  -- 2
+```
+
+## ST_NumInteriorRing
+  **Overloads:**
+* **`ST_NumInteriorRing(ST_Polygon)`** *return the number of interior rings in the polygon*
+  
+**Example:**
+```sql
+SELECT ST_NumInteriorRing(ST_Polygon(1,1, 1,4, 4,1)) FROM src LIMIT 1;  -- 0
+SELECT ST_NumInteriorRing(ST_Polygon('polygon ((0 0, 8 0, 0 8, 0 0), (1 1, 1 5, 5 1, 1 1))')) FROM src LIMIT 1;  -- 1
 ```
 
 ## ST_NumPoints
@@ -239,11 +259,31 @@ SELECT ST_Length(ST_Line(0.0,0.0, 3.0,4.0)) FROM src LIMIT 1;  --  5.0
 
 ## ST_PointN
   **Overloads:**
-* **`ST_PointN(geometry, n)`** *returns the point that is the nth vertex in an ST_Linestring or ST_MultiPoint*
+* **`ST_PointN(ST_Geometry, n)`** *returns the point that is the nth vertex in an ST_Linestring or ST_MultiPoint (1-based index)*
   
 **Example:**
 ```sql
-> SELECT ST_PointN(ST_LineString(1.5,2.5, 3.0,2.2), 2) FROM src LIMIT 1;  -- POINT(3.0 2.2)
+SELECT ST_PointN(ST_LineString(1.5,2.5, 3.0,2.2), 2) FROM src LIMIT 1;  -- POINT(3.0 2.2)
+```
+
+## ST_Ring
+  **Overloads:**
+* **`ST_Ring(ST_LineString)`** *return true if the linestring is closed & simple*
+  
+**Example:**
+```sql
+SELECT ST_Ring(ST_LineString(0.,0., 3.,4., 0.,4., 0.,0.)) FROM src LIMIT 1;  -- true
+SELECT ST_Ring(ST_LineString(0.,0., 1.,1., 1.,2., 2.,1., 1.,1., 0.,0.)) FROM src LIMIT 1;  -- false
+SELECT ST_Ring(ST_LineString(0.,0., 3.,4.)) FROM src LIMIT 1;  -- false
+```
+
+## ST_SRID
+  **Overloads:**
+* **`ST_SRID(ST_Geometry)`** *get the Spatial Reference ID of the geometry*
+  
+**Example:**
+```sql
+SELECT ST_SRID(ST_Point(1.5, 2.5)) FROM src LIMIT 1  -- returns SRID 0
 ```
 
 ## ST_StartPoint
@@ -270,18 +310,7 @@ SELECT ST_Length(ST_Line(0.0,0.0, 3.0,4.0)) FROM src LIMIT 1;  --  5.0
   
 **Example:**
 ```sql
-> SELECT ST_X(ST_Point(1.5, 2.5)) FROM src LIMIT 1;
-1.5
-```
-
-## ST_X
-  **Overloads:**
-* **`ST_X(point)`** *returns the X coordinate of point*
-  
-**Example:**
-```sql
-> SELECT ST_X(ST_Point(1.5, 2.5)) FROM src LIMIT 1;
-1.5
+SELECT ST_X(ST_Point(1.5, 2.5)) FROM src LIMIT 1;  --  1.5
 ```
 
 ## ST_Y
@@ -290,6 +319,14 @@ SELECT ST_Length(ST_Line(0.0,0.0, 3.0,4.0)) FROM src LIMIT 1;  --  5.0
   
 **Example:**
 ```sql
-> SELECT ST_Y(ST_Point(1.5, 2.5)) FROM src LIMIT 1;
-2.5
+SELECT ST_Y(ST_Point(1.5, 2.5)) FROM src LIMIT 1;  --  2.5
+```
+
+## ST_Z
+  **Overloads:**
+* **`ST_Z(point)`** *returns the Z coordinate of point*
+  
+**Example:**
+```sql
+SELECT ST_Z(ST_Point(1.5, 2.5)) FROM src LIMIT 1;  --  1.5
 ```

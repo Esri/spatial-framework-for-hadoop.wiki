@@ -1,30 +1,42 @@
+
 # Constructors
 
 
-## ST_AsJson
+## ST_AsGeoJSON
   **Overloads:**
-* **`ST_AsJson(geometry)`** *return json representation of geometry*
+* **`ST_AsGeoJSON(geometry)`** *return GeoJSON representation of geometry*
   
 **Example:**
 ```sql
-SELECT ST_AsJson(st_point(1.0, 2.0)) from onerow; -- {"x":1.0,"y":2.0}
-SELECT ST_AsJson(ST_SetSRID(ST_Point(1, 1), 4326)) from onerow; -- {"x":1.0,"y":1.0,"spatialReference":{"wkid":4326}}
+SELECT ST_AsGeoJSON(ST_Point(1.0, 2.0)) from onerow; -- {"type":"Point", "coordinates":[1.0, 2.0]}
+```
+
+## ST_AsJSON
+  **Overloads:**
+* **`ST_AsJSON(ST_Geometry)`** *return JSON representation of ST_Geometry*
+  
+**Example:**
+```sql
+SELECT ST_AsJSON(ST_Point(1.0, 2.0)) from onerow; -- {"x":1.0,"y":2.0}
+SELECT ST_AsJSON(ST_SetSRID(ST_Point(1, 1), 4326)) from onerow; -- {"x":1.0,"y":1.0,"spatialReference":{"wkid":4326}}
 ```
 
 ## ST_AsText
   **Overloads:**
-* **`ST_AsText(geometry)`** *return Well-Known Text (WKT) representation of geometry*
+* **`ST_AsText(ST_Geometry)`** *return Well-Known Text (WKT) representation of geometry*
   
 **Example:**
 ```sql
-SELECT ST_AsText(ST_Point(1, 2)) FROM onerow; // POINT (1 2)
+SELECT ST_AsText(ST_Point(1, 2)) FROM onerow; -- WKB representation of POINT (1 2)
 ```
+
+## ST_AsText
+  **Overloads:**
+* **`ST_AsText(ST_Geometry)`** *return Well-Known Text (WKT) representation of ST_Geometry*
   
-**OGC Compliance Notes :**
-```
-The OGC WKT standard dictates that a MultiPoint is represented as "MULTIPOINT ((1 2),(3 4))",
-however some existing WKT parsers only accept "MULTIPOINT (1 2, 3 4)".  ST_AsText will print
-the latter.
+**Example:**
+```sql
+SELECT ST_AsText(ST_Point(1, 2)) FROM onerow;  --  POINT (1 2)
 ```
 
 ## ST_GeomCollection
@@ -42,23 +54,23 @@ ST_GeomCollection on Hive does not support collections - only multi-part geometr
 ST_GeomCollection('POINT(1 1), LINESTRING(2 0,3 0)') -- not supported
 ```
 
-## ST_GeomFromGeoJson
+## ST_GeomFromGeoJSON
   **Overloads:**
-* **`ST_GeomFromGeoJson(json)`** *construct an ST_Geometry from GeoJson*
+* **`ST_GeomFromGeoJSON(json)`** *construct an ST_Geometry from GeoJSON*
   
 **Example:**
 ```sql
-> SELECT ST_GeomFromGeoJson('{"geometry":{"type":"Point", "coordinates":[1.2, 2.4]}}') FROM src LIMIT 1;  -- constructs ST_Point
-> SELECT ST_GeomFromGeoJson('{"geometry":{"type":"LineString", "coordinates":[[1,2], [3,4]]}}') FROM src LIMIT 1;  -- constructs ST_Linestring
+SELECT ST_GeomFromGeoJSON('{"type":"Point", "coordinates":[1.2, 2.4]}') FROM src LIMIT 1;  -- constructs ST_Point
+SELECT ST_GeomFromGeoJSON('{"type":"LineString", "coordinates":[[1,2], [3,4]]}') FROM src LIMIT 1;  -- constructs ST_LineString
 ```
 
-## ST_GeomFromJson
+## ST_GeomFromJSON
   **Overloads:**
-* **`ST_GeomFromJson(json)`** *construct an ST_Geometry from Esri JSON*
+* **`ST_GeomFromJSON(json)`** *construct an ST_Geometry from Esri JSON*
   
 **Example:**
 ```sql
-> SELECT ST_GeomFromJson('{"x":0.0,"y":0.0}') FROM src LIMIT 1;  -- constructs ST_Point
+SELECT ST_GeomFromJSON('{"x":0.0,"y":0.0}') FROM src LIMIT 1;  -- constructs ST_Point
 ```
 
 ## ST_GeomFromText
@@ -67,8 +79,18 @@ ST_GeomCollection('POINT(1 1), LINESTRING(2 0,3 0)') -- not supported
   
 **Example:**
 ```sql
-> SELECT ST_GeomFromText('linestring (1 0, 2 3)') FROM src LIMIT 1;  -- constructs ST_Linestring
-> SELECT ST_GeomFromText('multipoint ((1 0), (2 3))') FROM src LIMIT 1;  -- constructs ST_MultiPoint
+SELECT ST_GeomFromText('linestring (1 0, 2 3)') FROM src LIMIT 1;  -- constructs ST_Linestring
+SELECT ST_GeomFromText('multipoint ((1 0), (2 3))') FROM src LIMIT 1;  -- constructs ST_MultiPoint
+```
+
+## ST_GeomFromWKB
+  **Overloads:**
+* **`ST_GeomFromWKB(wkb)`** *construct an ST_Geometry from OGC well-known binary*
+  
+**Example:**
+```sql
+SELECT ST_GeomFromWKB(ST_AsBinary(ST_GeomFromText('linestring (1 0, 2 3)'))) FROM src LIMIT 1;  -- constructs ST_Linestring
+SELECT ST_GeomFromWKB(ST_AsBinary(ST_GeomFromText('multipoint ((1 0), (2 3))'))) FROM src LIMIT 1;  -- constructs ST_MultiPoint
 ```
 
 ## ST_GeometryType
@@ -82,6 +104,15 @@ ST_GeomCollection('POINT(1 1), LINESTRING(2 0,3 0)') -- not supported
 > SELECT ST_GeometryType(ST_Polygon(2,0, 2,3, 3,0)) FROM src LIMIT 1;  -- ST_Polygon
 ```
 
+## ST_LineFromWKB
+  **Overloads:**
+* **`ST_LineFromWKB(wkb)`** *construct an ST_LineString from OGC well-known binary*
+  
+**Example:**
+```sql
+SELECT ST_LineFromWKB(ST_AsBinary(ST_GeomFromText('linestring (1 0, 2 3)'))) FROM src LIMIT 1;  -- constructs ST_Linestring
+```
+
 ## ST_LineString
   **Overloads:**
 * **`ST_LineString(x, y, [x, y]*)`** *constructor for 2D line string*
@@ -91,6 +122,33 @@ ST_GeomCollection('POINT(1 1), LINESTRING(2 0,3 0)') -- not supported
 ```sql
 SELECT ST_LineString(1, 1, 2, 2, 3, 3) from src LIMIT 1;
 SELECT ST_LineString('linestring(1 1, 2 2, 3 3)') from src LIMIT 1;
+```
+
+## ST_MLineFromWKB
+  **Overloads:**
+* **`ST_MLineFromWKB(wkb)`** *construct an ST_MultiLineString from OGC well-known binary*
+  
+**Example:**
+```sql
+SELECT ST_MLineFromWKB(ST_AsBinary(ST_GeomFromText('multilinestring ((1 0, 2 3), (5 7, 7 5))'))) FROM src LIMIT 1;  -- constructs ST_MultiLineString
+```
+
+## ST_MPointFromWKB
+  **Overloads:**
+* **`ST_MPointFromWKB(wkb)`** *construct an ST_MultiPoint from OGC well-known binary*
+  
+**Example:**
+```sql
+SELECT ST_MPointFromWKB(ST_AsBinary(ST_GeomFromText('multipoint ((1 0), (2 3))'))) FROM src LIMIT 1;  -- constructs ST_MultiPoint
+```
+
+## ST_MPolyFromWKB
+  **Overloads:**
+* **`ST_MPolyFromWKB(wkb)`** *construct an ST_MultiPolygon from OGC well-known binary*
+  
+**Example:**
+```sql
+SELECT ST_MPolyFromWKB(ST_AsBinary(ST_GeomFromText('multipolygon (((0 0, 1 0, 0 1, 0 0)), ((2 2, 1 2, 2 1, 2 2)))'))) FROM src LIMIT 1;  -- constructs ST_MultiPolygon
 ```
 
 ## ST_MultiLineString
@@ -137,6 +195,15 @@ SELECT ST_Point(longitude, latitude) from src LIMIT 1;
 SELECT ST_Point('point (0 0)') from src LIMIT 1;
 ```
 
+## ST_PointFromWKB
+  **Overloads:**
+* **`ST_PointFromWKB(wkb)`** *construct an ST_Point from OGC well-known binary*
+  
+**Example:**
+```sql
+SELECT ST_PointFromWKB(ST_AsBinary(ST_GeomFromText('point (1 0))'))) FROM src LIMIT 1;  -- constructs ST_Point
+```
+
 ## ST_PointZ
   **Overloads:**
 * **`ST_PointZ(x, y, z)`** *constructor for 3D point*
@@ -144,6 +211,15 @@ SELECT ST_Point('point (0 0)') from src LIMIT 1;
 **Example:**
 ```sql
 SELECT ST_PointZ(longitude, latitude, elevation) from src LIMIT 1;
+```
+
+## ST_PolyFromWKB
+  **Overloads:**
+* **`ST_PolyFromWKB(wkb)`** *construct an ST_Polygon from OGC well-known binary*
+  
+**Example:**
+```sql
+SELECT ST_PolyFromWKB(ST_AsBinary(ST_GeomFromText('polygon ((0 0, 10 0, 0 10, 0 0))'))) FROM src LIMIT 1;  -- constructs ST_Polygon
 ```
 
 ## ST_Polygon
@@ -157,16 +233,6 @@ SELECT ST_Polygon(1, 1, 1, 4, 4, 4, 4, 1) from src LIMIT 1;  -- creates a rectan
 SELECT ST_Polygon('polygon ((1 1, 4 1, 1 4))') from src LIMIT 1;  -- creates a triangle
 ```
 
-## ST_SRID
-  **Overloads:**
-* **`ST_SRID(<ST_Geometry>)`** *get the Spatial Reference ID of the geometry*
-  
-**Example:**
-```sql
-> SELECT ST_SRID(ST_Point(1.5, 2.5)) FROM src LIMIT 1;
--- returns SRID
-```
-
 ## ST_SetSRID
   **Overloads:**
 * **`ST_SetSRID(<ST_Geometry>, SRID)`** *set the Spatial Reference ID of the geometry*
@@ -176,9 +242,3 @@ SELECT ST_Polygon('polygon ((1 1, 4 1, 1 4))') from src LIMIT 1;  -- creates a t
 > SELECT ST_SetSRID(ST_SetSRID(ST_Point(1.5, 2.5), 4326)) FROM src LIMIT 1;
 -- create a point and then set its SRID to 4326
 ```
-
-## ST_Union
-  **Overloads:**
-* **`ST_Union(ST_Geometry, ST_Geometry, ...)`** *returns an ST_Geometry as the union of the supplied ST_Geometries*
-Example: SELECT ST_AsText(ST_Union(ST_Polygon(1, 1, 1, 4, 4, 4, 4, 1), ST_Polygon(4, 1, 4, 4, 4, 8, 8, 1))) FROM onerow;
-MULTIPOLYGON (((4 1, 8 1, 4 8, 4 4, 1 4, 1 1, 4 1)))

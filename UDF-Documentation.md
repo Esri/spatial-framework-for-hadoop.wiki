@@ -1,21 +1,29 @@
+
 ### [[Constructors|UDF-Constructors]]
-* ST_AsJson
+* ST_AsGeoJSON
+* ST_AsJSON
+* ST_AsText
 * ST_AsText
 * ST_GeomCollection
-* ST_GeomFromGeoJson
-* ST_GeomFromJson
+* ST_GeomFromGeoJSON
+* ST_GeomFromJSON
 * ST_GeomFromText
+* ST_GeomFromWKB
 * ST_GeometryType
+* ST_LineFromWKB
 * ST_LineString
+* ST_MLineFromWKB
+* ST_MPointFromWKB
+* ST_MPolyFromWKB
 * ST_MultiLineString
 * ST_MultiPoint
 * ST_MultiPolygon
 * ST_Point
+* ST_PointFromWKB
 * ST_PointZ
+* ST_PolyFromWKB
 * ST_Polygon
-* ST_SRID
 * ST_SetSRID
-* ST_Union
 
 ### [[Relationship Tests|UDF-Relationships]]
 * ST_Contains
@@ -36,14 +44,17 @@
 * ST_Difference
 * ST_Envelope
 * ST_ExteriorRing
+* ST_InteriorRingN
 * ST_Intersection
 * ST_SymmetricDiff
+* ST_Union
 
 ### [[Accessors|UDF-Accessors]]
 * ST_Area
 * ST_Centroid
 * ST_CoordDim
 * ST_Dimension
+* ST_Distance
 * ST_GeodesicLengthWGS84
 * ST_GeometryN
 * ST_Is3D
@@ -62,10 +73,13 @@
 * ST_MinY
 * ST_MinZ
 * ST_NumGeometries
+* ST_NumInteriorRing
 * ST_NumPoints
 * ST_PointN
+* ST_Ring
+* ST_SRID
 * ST_StartPoint
 * ST_StartPoint
-* ST_X
 * ST_X
 * ST_Y
+* ST_Z
