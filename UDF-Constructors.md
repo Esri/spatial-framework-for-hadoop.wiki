@@ -1,6 +1,13 @@
-
 # Constructors
 
+## ST_AsBinary
+  **Overloads:**
+* **`ST_AsBinary(ST_Geometry)`** *return Well-Known Binary (WKB) representation of geometry*
+  
+**Example:**
+```sql
+SELECT ST_AsBinary(ST_Point(1, 2)) FROM onerow; -- WKB representation of POINT (1 2)
+```
 
 ## ST_AsGeoJSON
   **Overloads:**
@@ -19,15 +26,6 @@ SELECT ST_AsGeoJSON(ST_Point(1.0, 2.0)) from onerow; -- {"type":"Point", "coordi
 ```sql
 SELECT ST_AsJSON(ST_Point(1.0, 2.0)) from onerow; -- {"x":1.0,"y":2.0}
 SELECT ST_AsJSON(ST_SetSRID(ST_Point(1, 1), 4326)) from onerow; -- {"x":1.0,"y":1.0,"spatialReference":{"wkid":4326}}
-```
-
-## ST_AsText
-  **Overloads:**
-* **`ST_AsText(ST_Geometry)`** *return Well-Known Text (WKT) representation of geometry*
-  
-**Example:**
-```sql
-SELECT ST_AsText(ST_Point(1, 2)) FROM onerow; -- WKB representation of POINT (1 2)
 ```
 
 ## ST_AsText
