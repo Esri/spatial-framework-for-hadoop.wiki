@@ -2,10 +2,10 @@ The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-D
 
 ### Additional ST_Geometry Functions in Hive
 
-* **ST_GeomFromJson** - Create a geometry from Esri JSON
-* **ST_AsJson** - Return Esri JSON representation of geometry
-* **ST_GeomFromGeoJson** - Create a geometry from [GeoJSON](http://www.geojson.org/)
-* **ST_AsGeoJson** - Return GeoJSON representation of geometry (not yet implemented)
+* **ST_GeomFromJSON** - Create a geometry from Esri JSON
+* **ST_AsJSON** - Return Esri JSON representation of geometry
+* **ST_GeomFromGeoJSON** - Create a geometry from [GeoJSON](http://www.geojson.org/)
+* **ST_AsGeoJSON** - Return GeoJSON representation of geometry (requires geometry-api-java version 1.1)
 * **ST_PointZ** - constructor for 3D points from direct position
 * **ST_SetSRID** - set the spatial-reference ID, for a geometry constructed without it
 * **ST_GeodesicLengthWGS84** - geodesic length in meters rather than in angles
