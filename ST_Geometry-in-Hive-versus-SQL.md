@@ -39,7 +39,7 @@ ST_Union(ST_LineString(2,3, 4,5), ST_Point(1,1)) -- MULTILINESTRING ((2 3, 4 5))
 
 * **ST_GeomCollection**, **ST_GeomFromText**, **ST_NumGeometries**, **ST_GeometryN** - collection of varying geometry types is not supported; hive supports arrays
 * **ST_Geometry** - no constructor of this name - use one of the other constructors, e.g. ST_GeomFromText
-* **ST_Curve**, **ST_Surface**, **ST_MultiCurve**, **ST_MultiSurface** - Curve & Surface constructors not supported
+* **ST_Curve**, **ST_Surface**, **ST_MultiCurve**, **ST_MultiSurface** - Curve and Surface constructors not supported
 * **ST_PointOnSurface** - ST_PointOnSurface is not supported on Hive
 * **ST_GeoSize** - ST_GeoSize is not supported on Hive
 * **ST_Transform** - ST_Transform is not supported on Hive
