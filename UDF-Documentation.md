@@ -1,4 +1,3 @@
-
 ### [[Constructors|UDF-Constructors]]
 * ST_AsGeoJSON
 * ST_AsJSON
@@ -38,6 +37,9 @@
 * ST_Within
 
 ### [[Operations|UDF-Operations]]
+* ST_Aggr_ConvexHull
+* ST_Aggr_Intersection
+* ST_Aggr_Union
 * ST_Boundary
 * ST_Buffer
 * ST_ConvexHull
