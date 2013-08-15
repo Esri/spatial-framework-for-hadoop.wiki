@@ -3,6 +3,34 @@
 ***
 
 
+## ST_Aggr_ConvexHull
+  **Overloads:**
+* **`ST_Aggr_ConvexHull(ST_Geometry)`** *aggregate convex hull of all geometries passed*
+
+**Examples:**
+```sql
+SELECT ST_Aggr_ConvexHull(geometry) FROM source;  -- return convex hull of all geometries in source
+```
+
+## ST_Aggr_Intersection
+  **Overloads:**
+* **`ST_Aggr_Intersection(ST_Geometry)`** *aggregate intersection of all geometries passed*
+
+**Examples:**
+```sql
+SELECT ST_Aggr_Intersection(geometry) FROM source;  -- return intersection of all geometries in source
+```
+
+## ST_Aggr_Union
+  **Overloads:**
+* **`ST_Aggr_Union(ST_Geometry)`** *aggregate union of all geometries passed*
+
+**Examples:**
+```sql
+SELECT ST_Aggr_Union(geometry) FROM source;  -- return union of all geometries in source
+```
+
+
 ## ST_Boundary
   **Overloads:**
 * **`ST_Boundary(ST_Geometry)`** *boundary of the input ST_Geometry*
