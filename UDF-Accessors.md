@@ -55,7 +55,7 @@ SELECT ST_Distance(ST_Point(0.0,0.0), ST_Point(3.0,4.0)) FROM src LIMIT 1;  --  
 
 ## ST_GeodesicLengthWGS84
   **Overloads:**
-* **`ST_GeodesicLengthWGS84(line)`** *returns distance along line on WGS84 spheroid, in meters, for geographic coordinates*
+* **`ST_GeodesicLengthWGS84(line)`** *Returns distance along line on WGS84 spheroid, in meters, for geographic coordinates.  Requires the geometry to be in in WGS84 spatial reference, else returns NULL.*
   
 **Example:**
 ```sql
