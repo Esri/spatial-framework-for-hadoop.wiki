@@ -1,4 +1,3 @@
-
 ***
 # Accessors
 ***
@@ -60,8 +59,8 @@ SELECT ST_Distance(ST_Point(0.0,0.0), ST_Point(3.0,4.0)) FROM src LIMIT 1;  --  
   
 **Example:**
 ```sql
-SELECT ST_GeodesicLengthWGS84(ST_Linestring(0.0,0.0, 0.3,0.4)) FROM src LIMIT 1; -- 55km
-SELECT ST_GeodesicLengthWGS84(ST_Linestring(0.0,80.0, 0.3,80.4)) FROM src LIMIT 1; -- 45km
+SELECT ST_GeodesicLengthWGS84(ST_SetSRID(ST_Linestring(0.0,0.0, 0.3,0.4), 4326)) FROM src LIMIT 1; -- 55km
+SELECT ST_GeodesicLengthWGS84(ST_GeomFromText('MultiLineString((0.0 80.0, 0.3 80.4))', 4326)) FROM src LIMIT 1; -- 45km
 ```
 
 ## ST_GeometryN
