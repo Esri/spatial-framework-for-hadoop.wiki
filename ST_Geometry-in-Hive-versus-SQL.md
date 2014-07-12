@@ -9,6 +9,7 @@ The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-D
 * **ST_PointZ** - constructor for 3D points from direct position
 * **ST_SetSRID** - set the spatial-reference ID, for a geometry constructed without it
 * **ST_GeodesicLengthWGS84** - geodesic length in meters rather than in angles
+* **ST_Bin**, **ST_BinEnvelope** - aggregate into regular grid
 
 ### ST_Geometry Functions with Different Behavior
 
