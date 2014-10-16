@@ -1,4 +1,5 @@
 ### [[Constructors|UDF-Constructors]]
+* ST_AsBinary
 * ST_AsGeoJSON
 * ST_AsJSON
 * ST_AsText
