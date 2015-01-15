@@ -31,6 +31,17 @@ SELECT ST_Aggr_Union(geometry) FROM source;  -- return union of all geometries i
 ```
 
 
+## ST_Bin
+  **Overloads:**
+* **`ST_Bin(placeholder)`** *return bin ID for given point*
+
+
+## ST_BinEnvelope
+  **Overloads:**
+* **`ST_BinEnvelope(binsize, point)`** *return bin envelope for given point*
+* **`ST_BinEnvelope(binsize, binid)`** *return bin envelope for given bin ID*
+
+
 ## ST_Boundary
   **Overloads:**
 * **`ST_Boundary(ST_Geometry)`** *boundary of the input ST_Geometry*
