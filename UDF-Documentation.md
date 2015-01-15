@@ -41,6 +41,8 @@
 * ST_Aggr_ConvexHull
 * ST_Aggr_Intersection
 * ST_Aggr_Union
+* ST_Bin
+* ST_BinEnvelope
 * ST_Boundary
 * ST_Buffer
 * ST_ConvexHull
