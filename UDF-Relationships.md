@@ -55,16 +55,6 @@ SELECT ST_Intersects(st_linestring(0,0, 1,1), st_linestring(1,1, 0,0)) from src 
 SELECT ST_Intersects(st_linestring(0,0, 1,1), st_linestring(1,0, 0,1)) from src LIMIT 1;  -- return false
 ```
 
-## ST_Intersects
-  **Overloads:**
-* **`ST_Intersects(geometry1, geometry2)`** *return true if geometry1 intersects geometry2*
-  
-**Example:**
-```sql
-SELECT ST_Intersects(ST_LineString(2,0, 2,3), ST_Polygon(1,1, 4,1, 4,4, 1,4))) from src LIMIT 1;  -- return true
-SELECT ST_Intersects(ST_LineString(8,7, 7,8), ST_Polygon(1,1, 4,1, 4,4, 1,4)) from src LIMIT 1;  -- return false
-```
-
 ## ST_Overlaps
   **Overloads:**
 * **`ST_Overlaps(geometry1, geometry2)`** *return true if geometry1 overlaps geometry2*
