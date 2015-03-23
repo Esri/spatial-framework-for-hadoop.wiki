@@ -1,5 +1,3 @@
-**To view more info on each UDF, click the appropriate header (Constructors, Relationship Tests, Operations or Accessors)**
-
 ### [[Constructors|UDF-Constructors]]
 * [[ST_AsBinary|UDF-Constructors#st_asbinary]]
 * [[ST_AsGeoJSON|UDF-Constructors#st_asgeojson]]
