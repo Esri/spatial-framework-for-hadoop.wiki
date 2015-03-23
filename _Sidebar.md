@@ -15,7 +15,8 @@
  * [[Operations|UDF Operations]]
  * [[Accessors|UDF Accessors]]
 
-*[[ST_Geometry: Hive vs. SQL
+**Other**
+* [[ST_Geometry: Hive vs. SQL | ST_Geometry in Hive versus SQL]]
 
 ***
 
