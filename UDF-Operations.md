@@ -80,6 +80,8 @@ MULTIPOLYGON (((10 0, 10 10, 0 10, 0 5, 5 5, 5 0, 10 0)))
 ```
 
 ## ST_Envelope
+> Notes on Hive usage of [ST_Envelope](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+
   **Overloads:**
 * **`ST_Envelope(ST_Geometry)`** *the envelope of the ST_Geometry*
   
@@ -114,7 +116,9 @@ SELECT ST_InteriorRingN(ST_Polygon('polygon ((0 0, 8 0, 0 8, 0 0), (1 1, 1 5, 5 
 ```
 
 ## ST_Intersection
-  **Overloads:**
+> Notes on Hive usage of [ST_Intersection](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+ 
+ **Overloads:**
 * **`ST_Intersection(ST_Geometry1, ST_Geometry2)`** *intersection of ST_Geometry1 & ST_Geometry2*
   
 **Example:**
@@ -132,6 +136,8 @@ SELECT ST_AsText(ST_Intersection(ST_Polygon(2,0, 3,1, 2,1), ST_Polygon(1,1, 4,1,
 ```
 
 ## ST_SymmetricDiff
+>Notes on Hive usage of [ST_SymmetricDiff](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+
   **Overloads:**
 * **`ST_SymmetricDiff(ST_Geometry1, ST_Geometry2)`** *return the symmetric difference between ST_Geometry1 & ST_Geometry2*
   
@@ -144,6 +150,8 @@ MULTIPOLYGON (((0 0, 2 0, 2 1, 1 1, 1 2, 0 2, 0 0)), ((3 1, 3 3, 1 3, 1 2, 2 2, 
 ```
 
 ## ST_Union
+>Notes on Hive usage of [ST_Union](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+
   **Overloads:**
 * **`ST_Union(ST_Geometry, ST_Geometry, ...)`** *returns an ST_Geometry as the union of the supplied ST_Geometries*
 
