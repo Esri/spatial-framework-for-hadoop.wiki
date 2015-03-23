@@ -14,13 +14,15 @@ The Spatial Framework for Hadoop provides utilties for spatial data processing i
     * [[Operations|UDF Operations]]
     * [[Accessors|UDF Accessors]]
 
-
-### Where can I see this in action?
-
-* [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop)
-
 ### What else should I know about?
 
 * [Esri Geometry API](https://github.com/Esri/geometry-api-java) - Enables spatial data processing in 3rd-party data-processing solutions
 * [Geoprocessing Tools](https://github.com/Esri/geoprocessing-tools-for-hadoop) - ArcGIS Geoprocessing tools for Hadoop
 * [[ST_Geometry: Hive vs. SQL | ST_Geometry in Hive versus SQL]] - The differences in Hive and SQL when using ST_Geometry
+
+
+
+### Where can I see this in action?
+
+* [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop)
+ * [Samples](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples)
