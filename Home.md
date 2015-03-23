@@ -5,7 +5,15 @@ The Spatial Framework for Hadoop provides utilties for spatial data processing i
 ### What is in the framework?
 
 * [[JSON Utilities]] - Utilities for interacting with JSON exported from ArcGIS
+ * [[JSON Data Formats|JSON Formats]] - Overview of the two supported JSON formats
 * [[Hive Spatial]] - User-Defined Functions and SerDes for spatial analysis in Hive
+ * [[Hive JSON Serde]]
+ * [[UDF Documentation]] - List of available UDFs
+   * [[Constructors|UDF Constructors]]
+    * [[Relationship Tests|UDF Relationships]]
+    * [[Operations|UDF Operations]]
+    * [[Accessors|UDF Accessors]]
+
 
 ### Where can I see this in action?
 
@@ -15,4 +23,4 @@ The Spatial Framework for Hadoop provides utilties for spatial data processing i
 
 * [Esri Geometry API](https://github.com/Esri/geometry-api-java) - Enables spatial data processing in 3rd-party data-processing solutions
 * [Geoprocessing Tools](https://github.com/Esri/geoprocessing-tools-for-hadoop) - ArcGIS Geoprocessing tools for Hadoop
-* [[JSON Data Formats|JSON Formats]] - Overview of the two supported JSON formats
+* [[ST_Geometry: Hive vs. SQL | ST_Geometry in Hive versus SQL]] - The differences in Hive and SQL when using ST_Geometry
