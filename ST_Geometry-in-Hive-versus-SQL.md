@@ -2,14 +2,14 @@ The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-D
 
 ### Additional ST_Geometry Functions in Hive
 
-* **ST_GeomFromJSON** - Create a geometry from Esri JSON
-* **ST_AsJSON** - Return Esri JSON representation of geometry
-* **ST_GeomFromGeoJSON** - Create a geometry from [GeoJSON](http://www.geojson.org/)
-* **ST_AsGeoJSON** - Return GeoJSON representation of geometry (requires geometry-api-java version 1.1)
-* **ST_PointZ** - constructor for 3D points from direct position
-* **ST_SetSRID** - set the spatial-reference ID, for a geometry constructed without it
-* **ST_GeodesicLengthWGS84** - geodesic length in meters rather than in angles
-* **ST_Bin**, **ST_BinEnvelope** - aggregate into regular grid
+* **[[ST_GeomFromJSON|UDF-Constructors#st_geomfromjson]]** - Create a geometry from Esri JSON
+* **[[ST_AsJSON|UDF-Constructors#st_asjson]]** - Return Esri JSON representation of geometry
+* **[[ST_GeomFromGeoJSON|UDF-Constructors#st_geomfromgeomjson]]** - Create a geometry from [GeoJSON](http://www.geojson.org/)
+* **[[ST_AsGeoJSON|UDF-Constructors#st_asgeojson]]** - Return GeoJSON representation of geometry (requires geometry-api-java version 1.1)
+* **[[ST_PointZ|UDF-Constructors#st_pointz]]** - constructor for 3D points from direct position
+* **[[ST_SetSRID|UDF-Constructors#st_setsrid]]** - set the spatial-reference ID, for a geometry constructed without it
+* **[[ST_GeodesicLengthWGS84|UDF-Accessors#st_geodesiclengthwgs84]]** - geodesic length in meters rather than in angles
+* **[[ST_Bin|UDF-Operations#st_bin]]**, **[[ST_BinEnvelope|UDF-Operations#st_binenvelope]]** - aggregate into regular grid, tutorial [here](https://github.com/Esri/gis-tools-for-hadoop/wiki/Aggregating-CSV-Data-%28Spatial-Binning%29)
 
 ### ST_Geometry Functions with Different Behavior
 
