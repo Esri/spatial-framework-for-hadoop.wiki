@@ -33,7 +33,7 @@ _Oracle_: out-of-band value.
 ```ST_Intersection(ST_Polygon(2,0, 3,1, 2,1), ST_Polygon(1,1, 4,1, 4,4, 1,4))) -- MULTIPOLYGON EMPTY or LINESTRING (2 1, 3 1, 2 1)```
 * **[[ST_Union|UDF-Operations#st_union]]** - may drop lower-dimension members of the union
 ```ST_Union(ST_LineString(2,3, 4,5), ST_Point(1,1)) -- MULTILINESTRING ((2 3, 4 5))```
-* **[[ST_SymmetricDiff|UDF-Operations#st_symmetricdiff]]** - Hive-spatial follows the naming in the Esri implemention of ST_Geometry.  For the OGC naming, use an alias:  create temporary function ST_SymDifference as 'com.esri.hadoop.hive.ST_SymmetricDiff';
+* **[[ST_SymmetricDiff|UDF-Operations#st_symmetricdiff]]** - Hive-spatial follows the naming in the Esri implemention of ST_Geometry.  For the OGC naming, use an alias:  ```create temporary function ST_SymDifference as 'com.esri.hadoop.hive.ST_SymmetricDiff'```;
 
 ### ST_Geometry Functions Not Supported in Hive
 #### (but may be in some SQL implementations)
