@@ -29,7 +29,7 @@ SELECT ST_AsJSON(ST_SetSRID(ST_Point(1, 1), 4326)) from onerow; -- {"x":1.0,"y":
 ```
 
 ## ST_AsText
->Notes on Hive usage of [ST_PointN](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+>Notes on Hive usage of [ST_AsText](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
 
   **Overloads:**
 * **`ST_AsText(ST_Geometry)`** *return Well-Known Text (WKT) representation of ST_Geometry*
