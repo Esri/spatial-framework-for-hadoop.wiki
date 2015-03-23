@@ -15,6 +15,8 @@
  * [[Operations|UDF Operations]]
  * [[Accessors|UDF Accessors]]
 
+*[[ST_Geometry: Hive vs. SQL
+
 ***
 
 * [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop)
