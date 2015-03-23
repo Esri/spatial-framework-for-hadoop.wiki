@@ -19,7 +19,7 @@
 * [[ST_Geometry: Hive vs. SQL | ST_Geometry in Hive versus SQL]]
 
 ***
-
+**Toolkit Libraries**
 * [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop)
  * [Tutorials] (https://github.com/Esri/gis-tools-for-hadoop/wiki)
 * [Esri Geometry API](https://github.com/Esri/geometry-api-java)
