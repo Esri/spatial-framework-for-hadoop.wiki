@@ -27,12 +27,12 @@ The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-D
 _Hive_: null;
 _PostgreSQL_: empty;
 _Oracle_: out-of-band value.
-* **[[ST_AsText|UDF-Constructors#st_astext]]** - The OGC WKT standard dictates that a MultiPoint is represented as "MULTIPOINT ((1 2),(3 4))"; however some existing WKT parsers accept only "MULTIPOINT (1 2, 3 4)". ST_AsText outputs the former, compliant format, with the nested parentheses.
+* **[[ST_AsText|UDF-Constructors#st_astext]]** - The OGC WKT standard dictates that a MultiPoint is represented as ```MULTIPOINT ((1 2),(3 4))```; however some existing WKT parsers accept only ```MULTIPOINT (1 2, 3 4)```. ST_AsText outputs the former, compliant format, with the nested parentheses.
 * **[[ST_Envelope|UDF-Operations#st_envelope]]** - In the case of a point or a vertical or horizontal line, ST_Envelope may either apply a tolerance or return an empty envelope.
 * **[[ST_Intersection|UDF-Operations#st_intersection]]** - In the case where the two geometries intersect in a lower dimension, ST_Intersection may drop the lower-dimension intersections, or output a closed linestring.
-ST_Intersection(ST_Polygon(2,0, 3,1, 2,1), ST_Polygon(1,1, 4,1, 4,4, 1,4))) -- MULTIPOLYGON EMPTY or LINESTRING (2 1, 3 1, 2 1)
+```ST_Intersection(ST_Polygon(2,0, 3,1, 2,1), ST_Polygon(1,1, 4,1, 4,4, 1,4))) -- MULTIPOLYGON EMPTY or LINESTRING (2 1, 3 1, 2 1)```
 * **[[ST_Union|UDF-Operations#st_union]]** - may drop lower-dimension members of the union
-ST_Union(ST_LineString(2,3, 4,5), ST_Point(1,1)) -- MULTILINESTRING ((2 3, 4 5))
+```ST_Union(ST_LineString(2,3, 4,5), ST_Point(1,1)) -- MULTILINESTRING ((2 3, 4 5))```
 * **[[ST_SymmetricDiff|UDF-Operations#st_symmetricdiff]]** - Hive-spatial follows the naming in the Esri implemention of ST_Geometry.  For the OGC naming, use an alias:  create temporary function ST_SymDifference as 'com.esri.hadoop.hive.ST_SymmetricDiff';
 
 ### ST_Geometry Functions Not Supported in Hive
