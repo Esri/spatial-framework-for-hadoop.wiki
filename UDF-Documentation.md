@@ -39,21 +39,21 @@
 * [[ST_Within|UDF-Relationships#st_within]]
 
 ### [[Operations|UDF-Operations]]
-* ST_Aggr_ConvexHull
-* ST_Aggr_Intersection
-* ST_Aggr_Union
-* ST_Bin
-* ST_BinEnvelope
-* ST_Boundary
-* ST_Buffer
-* ST_ConvexHull
-* ST_Difference
-* ST_Envelope
-* ST_ExteriorRing
-* ST_InteriorRingN
-* ST_Intersection
-* ST_SymmetricDiff
-* ST_Union
+* [[ST_Aggr_ConvexHull|UDF-Operations#st_aggr_convexhull]]
+* [[ST_Aggr_Intersection|UDF-Operations#st_aggr_intersection]]
+* [[ST_Aggr_Union|UDF-Operations#st_aggr_union]]
+* [[ST_Bin|UDF-Operations#st_bin]]
+* [[ST_BinEnvelope|UDF-Operations#st_binenvelope]]
+* [[ST_Boundary|UDF-Operations#st_boundary]]
+* [[ST_Buffer|UDF-Operations#st_buffer]]
+* [[ST_ConvexHull|UDF-Operations#st_convexhull]]
+* [[ST_Difference|UDF-Operations#st_difference]]
+* [[ST_Envelope|UDF-Operations#st_envelope]]
+* [[ST_ExteriorRing|UDF-Operations#st_exteriorring]]
+* [[ST_InteriorRingN|UDF-Operations#st_interiorring]]
+* [[ST_Intersection|UDF-Operations#st_intersection]]
+* [[ST_SymmetricDiff|UDF-Operations#st_symmetricdiff]]
+* [[ST_Union|UDF-Operations#st_union]]
 
 ### [[Accessors|UDF-Accessors]]
 * ST_Area
