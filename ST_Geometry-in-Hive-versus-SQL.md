@@ -16,7 +16,7 @@ The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-D
 * **Overloaded constructors** -
   These overloaded constructors differ from other ST_Geometry implementations in how the caller can specify the spatial-reference ID.  Default SRID is plane, when the SRID is not specified.
 
-  - _Hive_: does not accept SRID in second argument - wrap with ST_SetSRID or use ST_GeomFromText;
+  - _Hive_: does not accept SRID in second argument - wrap with [[ST_SetSRID|UDF-Constructors#st_setsrid]] or use [[ST_GeomFromText|UDF-Constructors#st_geomfromtext]];
   - _PostgreSQL_: SRID in second argument is optional;
   - _Oracle_: SRID in second argument is required.  
 
