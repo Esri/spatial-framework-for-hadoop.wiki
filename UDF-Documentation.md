@@ -27,16 +27,16 @@
 * [[ST_SetSRID|UDF-Constructors#st_setsrid]]
 
 ### [[Relationship Tests|UDF-Relationships]]
-* ST_Contains
-* ST_Crosses
-* ST_EnvIntersects
-* ST_Equals
-* ST_Intersects
-* ST_Intersects
-* ST_Overlaps
-* ST_Relate
-* ST_Touches
-* ST_Within
+* [[ST_Contains|UDF-Relationships#st_contains]]
+* [[ST_Crosses|UDF-Relationships#st_crosees]]
+* [[ST_EnvIntersects|UDF-Relationships#st_envintersects]]
+* [[ST_Equals|UDF-Relationships#st_equals]]
+* [[ST_Intersects|UDF-Relationships#st_intersects]]
+* [[ST_Intersects|UDF-Relationships#st_intersects]]
+* [[ST_Overlaps|UDF-Relationships#st_overlaps]]
+* [[ST_Relate|UDF-Relationships#st_relate]]
+* [[ST_Touches|UDF-Relationships#st_touches]]
+* [[ST_Within|UDF-Relationships#st_within]]
 
 ### [[Operations|UDF-Operations]]
 * ST_Aggr_ConvexHull
