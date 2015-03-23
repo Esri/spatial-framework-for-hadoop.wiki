@@ -2,7 +2,7 @@
 * [[ST_AsBinary|UDF-Constructors#st_asbinary]]
 * [[ST_AsGeoJSON|UDF-Constructors#st_asgeojson]]
 * [[ST_AsJSON|UDF-Constructors#st_asjson]]
-* [[ST_AsText|UDF-Constructors#st_astext]]
+* [[ST_AsText|UDF-Constructors#st_astext]] -  Notes on Hive usage of [ST_AsText](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
 * [[ST_GeomCollection|UDF-Constructors#st_geomcollection]]
 * [[ST_GeomFromGeoJSON|UDF-Constructors#st_geomfromgeomjson]]
 * [[ST_GeomFromJSON|UDF-Constructors#st_geomfromjson]]
@@ -46,12 +46,12 @@
 * [[ST_Buffer|UDF-Operations#st_buffer]]
 * [[ST_ConvexHull|UDF-Operations#st_convexhull]]
 * [[ST_Difference|UDF-Operations#st_difference]]
-* [[ST_Envelope|UDF-Operations#st_envelope]]
+* [[ST_Envelope|UDF-Operations#st_envelope]] -  Notes on Hive usage of [ST_Envelope](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
 * [[ST_ExteriorRing|UDF-Operations#st_exteriorring]]
 * [[ST_InteriorRingN|UDF-Operations#st_interiorring]]
-* [[ST_Intersection|UDF-Operations#st_intersection]]
-* [[ST_SymmetricDiff|UDF-Operations#st_symmetricdiff]]
-* [[ST_Union|UDF-Operations#st_union]]
+* [[ST_Intersection|UDF-Operations#st_intersection]] -  Notes on Hive usage of [ST_Intersection](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+* [[ST_SymmetricDiff|UDF-Operations#st_symmetricdiff]] -  Notes on Hive usage of [ST_SymmetricDiff](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+* [[ST_Union|UDF-Operations#st_union]] -  Notes on Hive usage of [ST_Union](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
 
 ### [[Accessors|UDF-Accessors]]
 * [[ST_Area|UDF-Accessors#st_area]]
@@ -79,7 +79,7 @@
 * [[ST_NumGeometries|UDF-Accessors#st_numgeometries]]
 * [[ST_NumInteriorRing|UDF-Accessors#st_numinteriorring]]
 * [[ST_NumPoints|UDF-Accessors#st_numpoints]]
-* [[ST_PointN|UDF-Accessors#st_pointn]]
+* [[ST_PointN|UDF-Accessors#st_pointn]] -  Notes on Hive usage of [ST_PointN](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
 * [[ST_Ring|UDF-Accessors#st_ring]]
 * [[ST_SRID|UDF-Accessors#st_srid]]
 * [[ST_StartPoint|UDF-Accessors#st_startpoint]]
