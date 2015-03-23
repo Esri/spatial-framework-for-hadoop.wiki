@@ -257,6 +257,8 @@ SELECT ST_NumInteriorRing(ST_Polygon('polygon ((0 0, 8 0, 0 8, 0 0), (1 1, 1 5, 
 ```
 
 ## ST_PointN
+>Notes on Hive usage of [ST_PointN](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
+
   **Overloads:**
 * **`ST_PointN(ST_Geometry, n)`** *returns the point that is the nth vertex in an ST_Linestring or ST_MultiPoint (1-based index)*
   
