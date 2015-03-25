@@ -25,6 +25,16 @@ SELECT ST_Crosses(st_linestring(2,0, 2,3), st_polygon(1,1, 1,4, 4,4, 4,1)) from 
 SELECT ST_Crosses(st_linestring(0,2, 0,1), ST_linestring(2,0, 1,0)) from src LIMIT 1;  -- return false
 ```
 
+## ST_Disjoint
+  **Overloads:**
+* **`ST_Disjoint(geometry1, geometry2)`** *return true if the intersection of geometry1 and geometry2 is empty*
+  
+**Example:**
+```sql
+SELECT ST_Disjoint(ST_LineString(0,0, 0,1), ST_LineString(1,1, 1,0)) from src LIMIT 1;  -- return true
+SELECT ST_Disjoint(ST_LineString(0,0, 1,1), ST_LineString(1,0, 0,1)) from src LIMIT 1;  -- return false
+```
+
 ## ST_EnvIntersects
   **Overloads:**
 * **`ST_EnvIntersects(ST_Geometry1, ST_Geometry2)`** *return true if the envelopes of ST_Geometry1 and ST_Geometry2 intersect*
