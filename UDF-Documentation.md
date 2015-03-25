@@ -26,7 +26,8 @@
 
 ### [[Relationship Tests|UDF-Relationships]]
 * [[ST_Contains|UDF-Relationships#st_contains]]
-* [[ST_Crosses|UDF-Relationships#st_crosees]]
+* [[ST_Crosses|UDF-Relationships#st_crosses]]
+* [[ST_Disjoint|UDF-Relationships#st_disjoint]]
 * [[ST_EnvIntersects|UDF-Relationships#st_envintersects]]
 * [[ST_Equals|UDF-Relationships#st_equals]]
 * [[ST_Intersects|UDF-Relationships#st_intersects]]
