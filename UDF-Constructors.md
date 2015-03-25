@@ -54,14 +54,14 @@ ST_GeomCollection on Hive does not support collections - only multi-part geometr
 ST_GeomCollection('POINT(1 1), LINESTRING(2 0,3 0)') -- not supported
 ```
 
-## ST_GeomFromGeoJSON
+## ST_GeomFromGeoJson
   **Overloads:**
-* **`ST_GeomFromGeoJSON(json)`** *construct an ST_Geometry from GeoJSON*
+* **`ST_GeomFromGeoJson(json)`** *construct an ST_Geometry from GeoJSON*
   
 **Example:**
 ```sql
-SELECT ST_GeomFromGeoJSON('{"type":"Point", "coordinates":[1.2, 2.4]}') FROM src LIMIT 1;  -- constructs ST_Point
-SELECT ST_GeomFromGeoJSON('{"type":"LineString", "coordinates":[[1,2], [3,4]]}') FROM src LIMIT 1;  -- constructs ST_LineString
+SELECT ST_GeomFromGeoJson('{"type":"Point", "coordinates":[1.2, 2.4]}') FROM src LIMIT 1;  -- constructs ST_Point
+SELECT ST_GeomFromGeoJson('{"type":"LineString", "coordinates":[[1,2], [3,4]]}') FROM src LIMIT 1;  -- constructs ST_LineString
 ```
 
 ## ST_GeomFromJSON
@@ -239,6 +239,6 @@ SELECT ST_Polygon('polygon ((1 1, 4 1, 1 4))') from src LIMIT 1;  -- creates a t
   
 **Example:**
 ```sql
-> SELECT ST_SetSRID(ST_SetSRID(ST_Point(1.5, 2.5), 4326)) FROM src LIMIT 1;
+> SELECT ST_SetSRID(ST_Point(1.5, 2.5), 4326)) FROM src LIMIT 1;
 -- create a point and then set its SRID to 4326
 ```
