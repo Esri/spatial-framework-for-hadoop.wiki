@@ -296,13 +296,13 @@ SELECT ST_SRID(ST_Point(1.5, 2.5)) FROM src LIMIT 1  -- returns SRID 0
 > SELECT ST_StartPoint(ST_LineString(1.5,2.5, 3.0,2.2)) FROM src LIMIT 1;  -- POINT(1.5 2.5)
 ```
 
-## ST_StartPoint
+## ST_EndPoint
   **Overloads:**
-* **`ST_StartPoint(geometry)`** *returns the last point of an ST_Linestring*
+* **`ST_EndPoint(geometry)`** *returns the last point of an ST_Linestring*
   
 **Example:**
 ```sql
-> SELECT ST_StartPoint(ST_LineString(1.5,2.5, 3.0,2.2)) FROM src LIMIT 1;  -- POINT(3.0 2.0)
+> SELECT ST_EndPoint(ST_LineString(1.5,2.5, 3.0,2.2)) FROM src LIMIT 1;  -- POINT(3.0 2.0)
 ```
 
 ## ST_X
