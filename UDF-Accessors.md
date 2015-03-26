@@ -267,15 +267,15 @@ SELECT ST_NumInteriorRing(ST_Polygon('polygon ((0 0, 8 0, 0 8, 0 0), (1 1, 1 5, 
 SELECT ST_PointN(ST_LineString(1.5,2.5, 3.0,2.2), 2) FROM src LIMIT 1;  -- POINT(3.0 2.2)
 ```
 
-## ST_Ring
+## ST_IsRing
   **Overloads:**
-* **`ST_Ring(ST_LineString)`** *return true if the linestring is closed & simple*
+* **`ST_IsRing(ST_LineString)`** *return true if the linestring is closed & simple*
   
 **Example:**
 ```sql
-SELECT ST_Ring(ST_LineString(0.,0., 3.,4., 0.,4., 0.,0.)) FROM src LIMIT 1;  -- true
-SELECT ST_Ring(ST_LineString(0.,0., 1.,1., 1.,2., 2.,1., 1.,1., 0.,0.)) FROM src LIMIT 1;  -- false
-SELECT ST_Ring(ST_LineString(0.,0., 3.,4.)) FROM src LIMIT 1;  -- false
+SELECT ST_IsRing(ST_LineString(0.,0., 3.,4., 0.,4., 0.,0.)) FROM src LIMIT 1;  -- true
+SELECT ST_IsRing(ST_LineString(0.,0., 1.,1., 1.,2., 2.,1., 1.,1., 0.,0.)) FROM src LIMIT 1;  -- false
+SELECT ST_IsRing(ST_LineString(0.,0., 3.,4.)) FROM src LIMIT 1;  -- false
 ```
 
 ## ST_SRID
