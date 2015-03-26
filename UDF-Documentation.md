@@ -81,7 +81,7 @@
 * [[ST_NumInteriorRing|UDF-Accessors#st_numinteriorring]]
 * [[ST_NumPoints|UDF-Accessors#st_numpoints]]
 * [[ST_PointN|UDF-Accessors#st_pointn]] -  Notes on Hive usage of [ST_PointN](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
-* [[ST_Ring|UDF-Accessors#st_ring]]
+* [[ST_IsRing|UDF-Accessors#st_isring]]
 * [[ST_SRID|UDF-Accessors#st_srid]]
 * [[ST_StartPoint|UDF-Accessors#st_startpoint]]
 * [[ST_StartPoint|UDF-Accessors#st_startpoint]]
