@@ -84,7 +84,7 @@
 * [[ST_IsRing|UDF-Accessors#st_isring]]
 * [[ST_SRID|UDF-Accessors#st_srid]]
 * [[ST_StartPoint|UDF-Accessors#st_startpoint]]
-* [[ST_StartPoint|UDF-Accessors#st_startpoint]]
+* [[ST_EndPoint|UDF-Accessors#st_endpoint]]
 * [[ST_X|UDF-Accessors#st_x]]
 * [[ST_Y|UDF-Accessors#st_y]]
 * [[ST_Z|UDF-Accessors#st_z]]
