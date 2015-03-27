@@ -10,4 +10,4 @@
 |Hive 0.13.1 | <ul><li>[Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases)</li><li>To use `ST_GeomFromGeoJson` and `ST_Intersects`: `hive.cache.expr.evaluation = false` (see [ Issue 77](https://github.com/Esri/spatial-framework-for-hadoop/issues/77)) </li></ul> | 
 |Hive 0.14 | <ul><li>[Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases)</li><li>Unexpected results with `ST_X` and `ST_Y`: `hive.cache.expr.evaluation = false` (see [Issue 23](https://github.com/Esri/gis-tools-for-hadoop/issues/23))</li></ul>| 
 |Hive 1.0.0 |  <ul><li>[Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases)</li><li>Expected to work - no known issues</li></ul> | 
-|Hive 1.0.1 | <ul><li>[Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases)</li><li>Expected to work - no known issues</li></ul> | 
+|Hive 1.1.0 | <ul><li>[Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases)</li><li>Expected to work - no known issues</li></ul> | 
