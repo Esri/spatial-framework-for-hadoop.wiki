@@ -17,6 +17,7 @@
 
 **Other**
 * [[ST_Geometry: Hive vs. SQL | ST_Geometry in Hive versus SQL]]
+* [[ST_Geometry and Hive Compatibility | ST_Geometry for Hive Compatibility with Hive Versions]]
 
 ***
 **Toolkit Libraries**
