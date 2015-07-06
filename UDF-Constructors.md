@@ -117,11 +117,15 @@ SELECT ST_LineFromWKB(ST_AsBinary(ST_GeomFromText('linestring (1 0, 2 3)'))) FRO
   **Overloads:**
 * **`ST_LineString(x, y, [x, y]*)`** *constructor for 2D line string*
 * **`ST_LineString('linestring( ... )')`** *constructor for 2D line string*
-  
+* **`ST_LineString(array(x+), array(y+))`** *constructor for 2D line string*
+* **`ST_LineString(array(ST_Point(x,y)+)))`** *constructor for 2D line string*
+
 **Example:**
 ```sql
 SELECT ST_LineString(1, 1, 2, 2, 3, 3) from src LIMIT 1;
 SELECT ST_LineString('linestring(1 1, 2 2, 3 3)') from src LIMIT 1;
+SELECT ST_LineString(array(0,0), array (2,2)) from src LIMIT 1;
+SELECT ST_LineString(array(ST_Point(0, 0), ST_Point(2,2))) from src LIMIT 1;
 ```
 
 ## ST_MLineFromWKB
