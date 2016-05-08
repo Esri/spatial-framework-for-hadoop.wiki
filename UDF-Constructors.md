@@ -9,16 +9,16 @@
 SELECT ST_AsBinary(ST_Point(1, 2)) FROM onerow; -- WKB representation of POINT (1 2)
 ```
 
-## ST_AsGeoJSON
+## ST_AsGeoJson
   **Overloads:**
-* **`ST_AsGeoJSON(geometry)`** *return GeoJSON representation of geometry*
+* **`ST_AsGeoJson(geometry)`** *return GeoJson representation of geometry*
   
 **Example:**
 ```sql
-SELECT ST_AsGeoJSON(ST_Point(1.0, 2.0)) from onerow; -- {"type":"Point", "coordinates":[1.0, 2.0]}
+SELECT ST_AsGeoJson(ST_Point(1.0, 2.0)) from onerow; -- {"type":"Point", "coordinates":[1.0, 2.0]}
 ```
 
-## ST_AsJSON
+## ST_AsJson
   **Overloads:**
 * **`ST_AsJSON(ST_Geometry)`** *return JSON representation of ST_Geometry*
   
