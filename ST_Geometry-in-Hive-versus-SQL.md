@@ -1,4 +1,4 @@
-The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-Documentation) are modeled after existing implementations of [ST_Geometry](http://resources.arcgis.com/en/help/main/10.1/index.html#/A_quick_tour_of_SQL_functions_used_with_ST_Geometry/006z0000003n000000/).  Listed below are some differences from the SQL-based implementations.
+The Hive [UDF's](https://github.com/Esri/spatial-framework-for-hadoop/wiki/UDF-Documentation) are modeled after existing implementations of [ST_Geometry](http://desktop.arcgis.com/en/arcmap/latest/manage-data/using-sql-with-gdbs/a-quick-tour-of-sql-functions-used-with-st-geometry.htm).  Listed below are some differences from the SQL-based implementations.
 
 ### Additional ST_Geometry Functions in Hive
 
