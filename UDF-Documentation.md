@@ -2,10 +2,12 @@
 * [[ST_AsBinary|UDF-Constructors#st_asbinary]]
 * [[ST_AsGeoJSON|UDF-Constructors#st_asgeojson]]
 * [[ST_AsJSON|UDF-Constructors#st_asjson]]
+* [[ST_AsShape|UDF-Constructors#st_asshape]]
 * [[ST_AsText|UDF-Constructors#st_astext]] -  Notes on Hive usage of [ST_AsText](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
 * [[ST_GeomCollection|UDF-Constructors#st_geomcollection]]
 * [[ST_GeomFromGeoJSON|UDF-Constructors#st_geomfromgeojson]]
 * [[ST_GeomFromJSON|UDF-Constructors#st_geomfromjson]]
+* [[ST_GeomFromShape|UDF-Constructors#st_geomfromshape]]
 * [[ST_GeomFromText|UDF-Constructors#st_geomfromtext]]
 * [[ST_GeomFromWKB|UDF-Constructors#st_geomfromwkb]]
 * [[ST_GeometryType|UDF-Constructors#st_geometrytype]]
