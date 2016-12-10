@@ -82,6 +82,15 @@ SELECT ST_GeomFromGeoJson('{"type":"LineString", "coordinates":[[1,2], [3,4]]}')
 SELECT ST_GeomFromJSON('{"x":0.0,"y":0.0}') FROM src LIMIT 1;  -- constructs ST_Point
 ```
 
+## ST_GeomFromShape
+  **Overloads:**
+* **`ST_GeomFromShape(shape)`** *construct an ST_Geometry from Esri shape representation of geometry*
+  
+**Example:**
+```sql
+SELECT ST_GeomFromShape(ST_AsShape(ST_Point(1, 2))); -- constructs ST_Point
+```
+
 ## ST_GeomFromText
   **Overloads:**
 * **`ST_GeomFromText(wkt)`** *construct an ST_Geometry from OGC well-known text*
