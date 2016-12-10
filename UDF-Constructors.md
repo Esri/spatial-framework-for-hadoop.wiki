@@ -28,6 +28,15 @@ SELECT ST_AsJSON(ST_Point(1.0, 2.0)) from onerow; -- {"x":1.0,"y":2.0}
 SELECT ST_AsJSON(ST_SetSRID(ST_Point(1, 1), 4326)) from onerow; -- {"x":1.0,"y":1.0,"spatialReference":{"wkid":4326}}
 ```
 
+## ST_AsShape
+  **Overloads:**
+* **`ST_AsShape(ST_Geometry)`** *return Esri shape representation of geometry*
+  
+**Example:**
+```sql
+SELECT ST_AsShape(ST_Point(1, 2)) FROM onerow; -- Esri shape representation of POINT (1 2)
+```
+
 ## ST_AsText
 >Notes on Hive usage of [ST_AsText](https://github.com/Esri/spatial-framework-for-hadoop/wiki/ST_Geometry-in-Hive-versus-SQL#st_geometry-functions-with-different-behavior)
 
