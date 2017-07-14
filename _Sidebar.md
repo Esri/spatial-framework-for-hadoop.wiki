@@ -8,7 +8,7 @@
 
 **Hive Spatial**  
 * [[Overview|Hive Spatial]]
-* [[Hive JSON Serde]]
+* [[Hive JSON SerDe]]
 * [[UDF Documentation]]
  * [[Constructors|UDF Constructors]]
  * [[Relationship Tests|UDF Relationships]]
