@@ -26,7 +26,7 @@ Take this small dataset of two [[Unenclosed JSON|JSON Formats]]  files that live
     { "attributes" : { "Name" : "Colorado" }, "geometry" : ... }
     ```
 
-For this dataset, we will use `UnenclosedJsonInputFormat` and `UnenclosedJsonRecordReader`.  The RecordReader is created for each input split by the input format under the covers.
+For this dataset, we will use `UnenclosedEsriJsonInputFormat` and `UnenclosedEsriJsonRecordReader`.  The RecordReader is created for each input split by the input format under the covers.
 
 In this case, each mapper will receive an entire `.json` file.  
 
@@ -119,5 +119,3 @@ public void map(LongWritable key, Text val, Context context)
     }
 }
 ```
- 
- 
