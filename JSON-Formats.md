@@ -58,7 +58,7 @@ An enclosed JSON document is a valid document in its entirety based on standard 
 
 ## <a name="Unenclosed"/> Unenclosed JSON
 
-The unenclosed JSON is a simplified version of the enclosed JSON.  There is no header information and it can be appended to.  While this JSON is not valid as an entire document, when read into Hadoop with the help of the [[JSON-Utilities]], it is broken up into individual records which are valid and can be parsed with a JSON parser. 
+The unenclosed JSON is a simplified version of the enclosed JSON.  There is no header information and it can be appended to.  While this JSON is not valid as an entire document, when read into Hadoop with the help of the [[JSON-Utilities]], it is broken up into individual records which are valid and can be parsed with a JSON parser. (Unenclosed JSON is similar to, but more general than, [JSON Lines](http://jsonlines.org/).)
 
 ```json
 {
