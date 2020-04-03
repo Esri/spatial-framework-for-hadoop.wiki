@@ -10,8 +10,8 @@
   
 **Example:**
 ```sql
-SELECT ST_Contains(st_polygon(1,1, 1,4, 4,4, 4,1), st_point(2, 3) from src LIMIT 1;  -- return true
-SELECT ST_Contains(st_polygon(1,1, 1,4, 4,4, 4,1), st_point(8, 8) from src LIMIT 1;  -- return false
+SELECT ST_Contains(ST_Polygon(1,1, 1,4, 4,4, 4,1), ST_Point(2, 3)) from src LIMIT 1;  -- return true
+SELECT ST_Contains(ST_Polygon(1,1, 1,4, 4,4, 4,1), ST_Point(8, 8)) from src LIMIT 1;  -- return false
 ```
 
 ## ST_Crosses
