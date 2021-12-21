@@ -1,3 +1,5 @@
+**SparkSQL**: [Use Spatial Framework v1.2+](https://github.com/Esri/spatial-framework-for-hadoop/releases) (v2 recommended).
+
 | Hive Version   |   Compatibility Notes    |
 |----------|:-------------|
 |Hive 3<br/>Hive 2.3+ | [Use Spatial Framework v2.2+](https://github.com/Esri/spatial-framework-for-hadoop/releases) |
