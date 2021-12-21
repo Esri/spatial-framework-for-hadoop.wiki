@@ -22,7 +22,7 @@ The Spatial Framework for Hadoop provides utilties for spatial data processing i
 ### What other projects are in this toolkit?
 * [Esri Geometry API](https://github.com/Esri/geometry-api-java) - Enables spatial data processing in 3rd-party data-processing solutions
 * [Geoprocessing Tools](https://github.com/Esri/geoprocessing-tools-for-hadoop) - ArcGIS Geoprocessing tools for Hadoop
-* [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop) - ArcGIS Geoprocessing tools for Hadoop
+* [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop) - GIS tools that leverage the Spatial Framework for Hadoop
 
 
 
