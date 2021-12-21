@@ -6,7 +6,7 @@ The Spatial Framework for Hadoop provides utilties for spatial data processing i
 
 * [[JSON Utilities]] - Utilities for interacting with JSON exported from ArcGIS
  * [[JSON Data Formats|JSON Formats]] - Overview of the two supported JSON formats
-* [[Hive Spatial]] - User-Defined Functions and SerDes for spatial analysis in Hive
+* [[Hive Spatial]] - User-Defined Functions and SerDes for spatial analysis in Hive and SparkSQL
  * [[Hive JSON Serde]]
  * [[UDF Documentation]] - List of available UDFs
    * [[Constructors|UDF Constructors]]
