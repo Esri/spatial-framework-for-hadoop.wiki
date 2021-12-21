@@ -1,8 +1,8 @@
 | Hive Version   |   Compatibility Notes    |
 |----------|:-------------|
-|Hive 2.3+ | <ul><li>[Use Spatial Framework v2.0+](https://github.com/Esri/spatial-framework-for-hadoop/issues/130)</li><li>[ST_Bin: decimal bin size](../pull/164)</li></ul> |
-|Hive 2.{0,1,2} | <ul><li>[Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases)</li><li>Expected to work - no known issues</li></ul> |
-|Hive 1.x |  <ul><li>[Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases)</li><li>Expected to work - no known issues</li></ul> |
+|Hive 3<br/>Hive 2.3+ | [Use Spatial Framework v2.2+](https://github.com/Esri/spatial-framework-for-hadoop/releases) |
+|Hive 2.{0,1,2} | [Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases) (v2 recommended) |
+|Hive 1.x | [Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases) (v2 recommended) |
 
 Hive v0 is deprecated; historical compatibility notes are retained here.
 
