@@ -6,7 +6,7 @@
 |Hive 2.{0,1,2} | [Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases) (v2 recommended) |
 |Hive 1.x | [Use Spatial Framework v1.1+](https://github.com/Esri/spatial-framework-for-hadoop/releases) (v2 recommended) |
 
-Hive v0 is deprecated; historical compatibility notes are retained here.
+Hive v0 is no longer supported; historical compatibility notes are retained here.
 
 | Hive Version   |   Historical Notes   |
 |----------|:-------------|
